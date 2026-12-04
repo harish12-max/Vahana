@@ -114,8 +114,8 @@ The following details are reserved for providing your instructor with access to 
 
 | Detail | Value |
 |---|---|
-| Admin Email | harish12@gmail.com |
-| Admin Password | 1234567890 |
+| Admin Email | Shared privately with evaluator |
+| Admin Password | Shared privately with evaluator |
 
 **Security note:** Do not publish admin passwords, secret keys, database credentials, JWT secrets, or Cloudinary API secrets in this public README. Share temporary demonstration credentials privately with your instructor and change or revoke them after the evaluation.
 
@@ -301,6 +301,18 @@ The `Documentation/` directory contains the project's supporting documents, incl
 - System Architecture
 - UI/UX documentation
 - Development documentation
+
+## Updated Documentation (v1.1)
+
+The current implementation documentation is available in [Documentation/Updated-v1.1](./Documentation/Updated-v1.1/):
+
+- [Product Requirements Document](./Documentation/Updated-v1.1/01-Product-Requirements.md)
+- [Software Requirements Specification](./Documentation/Updated-v1.1/02-Software-Requirements-Specification.md)
+- [System Architecture](./Documentation/Updated-v1.1/03-System-Architecture.md)
+- [UI/UX Specification](./Documentation/Updated-v1.1/04-UI-UX-Specification.md)
+- [Development and Operations Guide](./Documentation/Updated-v1.1/05-Development-and-Operations.md)
+
+These documents describe the current codebase and explicitly distinguish implemented capabilities from planned enhancements.
 
 ## Author
 
